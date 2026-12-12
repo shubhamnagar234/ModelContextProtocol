@@ -1,0 +1,21 @@
+[project]
+name = "06-how-to-build-local-mcp-servers"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Shubham Nagar", email = "shubhamnagar234@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "fastapi>=0.168.0",
+    "fastmcp>=4.2.8",
+    "uvicorn>=0.56.0",
+]
+
+[project.scripts]
+06-how-to-build-local-mcp-servers = "06_how_to_build_local_mcp_servers:main"
+
+[build-system]
+requires = ["uv_build>=0.12.17,<0.13.0"]
+build-backend = "uv_build"
